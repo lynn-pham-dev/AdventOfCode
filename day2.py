@@ -1,9 +1,11 @@
 #### PROBLEM ####
 #
+#
 # Using the program of the robot (input2.txt),
 # find the distance the robot travels through
 # a pattern of 'roygbv' lights
-# 
+#
+# # 
 #################
 
 # opening the file and storing as a string
